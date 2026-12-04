@@ -65,7 +65,8 @@ Note: I cannot create the Replit project for you from here, but the import link 
 
 - GitHub repository: https://github.com/kchang6-tech/study-simplified
 - Replit import link (create a Repl from this repo): https://replit.com/github/kchang6-tech/study-simplified
-
+- Replit app link: https://study-simplified.replit.app/
+- Video: https://drive.google.com/file/d/1FgF8HDOoi3jqoL18W8b8WZNoupIjbc76/view?usp=drive_link
 ---
 
 If you'd like, I can also:
