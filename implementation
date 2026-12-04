@@ -1,0 +1,91 @@
+# Study Simplified: Implementation and Ethics
+
+## 1. Product Judgment and Problem Selection
+
+Study Simplified was developed around a problem that many college students experience: understanding and organizing complicated lecture notes.
+
+The original product idea was to create a tool that could take student-provided notes and turn them into simpler explanations, key concepts, and practice questions. I chose this direction because it addressed a recognizable student need and could be demonstrated through a relatively simple prototype.
+
+I prioritized the central user experience rather than attempting to build a complete educational platform. The initial scope focused on one action: entering lecture notes and receiving a structured study guide.
+
+This decision connects to the course concept of a **Minimum Viable Product (MVP)**. An MVP is a limited version of a product designed to test its central value before investing in additional features. Rather than building accounts, databases, multiple subject areas, or other features immediately, I focused on demonstrating the basic study-guide workflow.
+
+The checkpoint prototype helped make the idea more concrete. It demonstrated that a consistent format containing a simplified explanation, three key concepts, and three practice questions could provide a useful starting point for studying.
+
+However, peer feedback also changed my understanding of what makes the product useful. Producing an organized response is not enough if the response is unrelated to the student's actual notes. This shifted my priorities toward more careful topic recognition, input validation, and communicating the prototype's limitations.
+
+## 2. Building with AI
+
+AI tools supported both the planning and development of Study Simplified.
+
+ChatGPT helped brainstorm the product concept, organize the problem statement, develop the initial user journey, and identify possible improvements. Replit Agent assisted with translating product requirements into application changes and suggesting implementation approaches.
+
+One useful example involved the original prototype's keyword-matching behavior. Peer feedback identified that entering tax-related information could produce an income-statement response because both topics contained similar keywords, such as expenses.
+
+A broad keyword-matching approach might have seemed like an easy way to support more topics. However, accepting that approach without considering the result could make the product less reliable. I prioritized clearer topic recognition and unsupported-topic messages instead.
+
+This illustrates why AI assistance still requires human judgment. AI can suggest ways to implement a feature, but those suggestions need to be evaluated against the actual problem and the consequences for users.
+
+The submitted product also demonstrates an important distinction between using AI to build a product and implementing AI inside a product. Although AI tools assisted with development, Study Simplified does not currently connect to a live AI model. Its responses use prepared examples and topic recognition.
+
+The intended future AI functionality would interpret different lecture notes and generate study materials adapted to their content. The current prototype demonstrates the intended experience without claiming that this capability has already been implemented.
+
+## 3. Risks and Trade-Offs
+
+Two important risks emerged during development: over-reliance on inaccurate study materials and limitations in the prototype's accessibility and subject coverage.
+
+### Risk One: Over-Reliance on Inaccurate Information
+
+The primary risk is that students may trust an incorrect or unrelated study guide.
+
+College students could use the application when preparing for exams or trying to understand unfamiliar concepts. If the application provides misleading information, students may memorize incorrect explanations or misunderstand course material.
+
+This risk is especially important for an educational product because an organized response can appear authoritative even when it is incomplete or incorrect.
+
+The project addresses this concern through improved topic recognition, unsupported-topic messages, and transparency about the use of prepared examples.
+
+The five checkpoint tests provided some evidence that the revised prototype handles its supported and unsupported examples appropriately. In particular, tax-related notes and photosynthesis notes received unsupported-topic messages instead of unrelated finance study guides.
+
+However, these tests do not establish that every supported response is accurate or that a future live AI model would generate reliable explanations.
+
+### Risk Two: Limited Accessibility and Subject Coverage
+
+Another risk is that the product may not be useful to students across different academic subjects, learning needs, or levels of familiarity with course material.
+
+The submitted prototype focuses on a limited set of business and finance topics. Students studying biology, history, mathematics, or other subjects may not receive a study guide.
+
+This limits who can benefit from the product and could create an uneven experience for students whose subjects are not supported.
+
+The current safeguard is to communicate unsupported topics rather than imply that the application can handle every subject. This is more transparent, but it does not solve the underlying coverage limitation.
+
+Future development should include testing across different subjects and considering accessibility needs such as readable layouts, clear language, and compatibility with assistive technologies.
+
+## 4. Safeguards, Human Control, and Remaining Limitations
+
+The second course concept relevant to this project is **human-in-the-loop AI**.
+
+Human-in-the-loop systems keep people involved in evaluating or controlling outputs rather than treating automated results as automatically correct.
+
+This concept is relevant to Study Simplified because students should remain responsible for evaluating the information they use to study.
+
+The prototype's unsupported-topic handling is one demonstrated safeguard. Instead of returning an unrelated prepared response, the application communicates when it cannot support the topic.
+
+The project also emphasizes the importance of comparing study materials with original course content and being transparent about the use of prepared examples.
+
+The five tests provide evidence that the prototype handled the tested inputs as intended. However, the evidence is limited to a small number of prepared examples. It does not demonstrate that the product can accurately interpret arbitrary notes or that students will consistently verify its output.
+
+A future live AI implementation would introduce additional concerns, including hallucinations, inconsistent explanations, and possible exposure of sensitive information included in student notes. These issues would require additional safeguards, such as clear data-handling practices, careful prompt design, and further accuracy testing.
+
+## 5. Entrepreneurial Learning
+
+The most important lesson from this project is that building an AI product involves more than making a feature work.
+
+A product must solve a real user problem, communicate its limitations, and provide an experience that users can trust.
+
+The peer feedback process was particularly useful because it revealed a problem that might not have been obvious from simply looking at the application: a response can appear helpful while addressing the wrong topic.
+
+This changed my understanding of what should be prioritized. Instead of focusing on adding more prepared examples or expanding the interface, I focused on handling unsupported inputs more responsibly.
+
+This lesson also applies to my ESTEEM capstone and future ventures. Early product development should begin with understanding users' actual experiences and needs rather than assuming that a particular solution is necessary. Small prototypes and direct feedback can help identify whether a proposed product provides value before investing in more complicated technology.
+
+Overall, Study Simplified demonstrated how an early AI-related product can be evaluated through a limited prototype, user feedback, testing, and responsible product decisions. It also reinforced that transparency and human judgment are important parts of building useful technology.
