@@ -1,0 +1,143 @@
+# Study Simplified: Final Product Requirements Document
+
+## 1. Product Overview
+
+Study Simplified is an educational study-support prototype designed to help college students understand and review complicated lecture notes. The product allows students to enter course notes and receive a simplified explanation, three key concepts, and three practice questions.
+
+The goal is to make course materials easier to understand and provide students with a starting point for studying without requiring them to manually reorganize all their notes.
+
+The submitted prototype focuses on a limited number of business and finance topics. It uses prepared sample responses rather than a live AI model.
+
+## 2. Problem and Primary User
+
+The primary user is an undergraduate college student who encounters lengthy, technical, or confusing lecture notes.
+
+Students often need to spend additional time identifying the most important concepts, translating unfamiliar terminology into simpler language, and creating practice questions. This can make studying more time-consuming and difficult, particularly when course material is unfamiliar.
+
+Study Simplified explores whether a structured study guide can make this process easier.
+
+The intended benefit is to give students a more accessible starting point for understanding and reviewing their course materials.
+
+## 3. Central User Journey
+
+The central user journey is:
+
+1. The student opens Study Simplified.
+2. The student pastes lecture notes into the text input area.
+3. The student selects "Simplify My Notes."
+4. The application checks the input against its supported topics.
+5. If the topic is supported, the application displays a study guide.
+6. The student reviews the explanation, key concepts, and practice questions.
+
+The resulting study guide contains:
+
+- **The Big Idea:** A plain-language explanation of the topic.
+- **Three Key Concepts:** Important terms and their definitions.
+- **Three Practice Questions:** Questions that help students review their understanding.
+
+If the input is empty, the application requests lecture notes. If the topic is unsupported, the application communicates that limitation instead of returning an unrelated prepared response.
+
+## 4. Features and Implementation Status
+
+| Feature | Status | Description |
+|---|---|---|
+| Lecture note input | Functional | Students can paste notes into the application. |
+| Simplify My Notes button | Functional | Initiates the study-guide process. |
+| Income statement study guide | Functional using prepared content | Displays an explanation, concepts, and practice questions. |
+| Balance sheet study guide | Functional using prepared content | Displays an explanation, concepts, and practice questions. |
+| Topic recognition | Functional but limited | Determines whether input matches supported topics. |
+| Unsupported-topic handling | Functional | Displays a message when the topic is not supported. |
+| Empty-input validation | Functional | Requests that students enter lecture notes. |
+| Live AI analysis | Planned | Not connected in the submitted prototype. |
+| Additional academic subjects | Planned | Future expansion beyond supported business and finance topics. |
+
+## 5. AI Role and Intended Value
+
+The intended AI functionality is to interpret student-provided lecture notes and transform them into easier-to-understand study materials.
+
+The intended process is:
+
+**Input:** Student-pasted lecture notes.
+
+**AI tasks:**
+- Simplify complex explanations.
+- Identify important concepts.
+- Generate practice questions.
+
+**Output:**
+- A simplified explanation.
+- Three key concepts.
+- Three practice questions.
+
+AI is appropriate for this product direction because students may provide different notes, subjects, and levels of detail. A live AI model could interpret varied language and generate explanations that adapt to the specific material.
+
+A fixed template or keyword-based system is more limited because it can only provide responses that have already been prepared or anticipated.
+
+However, the submitted prototype does not currently connect to a live AI model. It uses prepared responses and topic recognition to demonstrate the intended user experience.
+
+Students remain responsible for reviewing the information and comparing it with their original course materials.
+
+## 6. Implementation Overview
+
+The prototype is a browser-based application.
+
+Its basic structure consists of:
+
+- A user interface where students enter lecture notes.
+- Application logic that checks the input against supported topics.
+- Prepared study-guide content associated with supported topics.
+- A results area that displays the study guide or an unsupported-input message.
+
+The submitted version does not require a connected AI model, external AI API, or database. Its prepared responses simulate the intended AI experience.
+
+The implementation therefore demonstrates the basic product workflow without claiming that live AI interpretation has been completed.
+
+## 7. Evidence and Product Decisions
+
+The prototype was evaluated through five tests:
+
+1. Income statement notes.
+2. Balance sheet notes.
+3. Tax-related notes.
+4. Empty input.
+5. Unsupported photosynthesis notes.
+
+All five tests produced the expected behavior.
+
+Three findings influenced the final product direction.
+
+**First, students benefit from a consistent study-guide structure.** The income statement and balance sheet tests demonstrated that the prototype could present information in a predictable format with an explanation, concepts, and practice questions.
+
+**Second, unsupported topics need to be handled carefully.** Earlier peer feedback identified a problem with keyword matching that could return unrelated information. The revised prototype displayed an unsupported-topic message for the tax-related input instead of returning an unrelated study guide.
+
+**Third, input validation and transparency matter.** The empty-input test confirmed that the application requests information before proceeding. Unsupported-topic tests also demonstrated that the prototype communicates its current limitations.
+
+Supporting documentation:
+
+- [Prototype Testing](testing.md)
+- [Peer Feedback and Revision](revision.md)
+- [Risk Assessment](risk-assessment.md)
+
+These findings support the basic user experience and the revised input-handling behavior. They do not establish the accuracy of a live AI model because no live model was used.
+
+## 8. Limitations and Next Priorities
+
+The submitted prototype has several limitations:
+
+- It uses prepared sample responses rather than live AI analysis.
+- It supports a limited number of business and finance topics.
+- It cannot reliably interpret arbitrary lecture notes.
+- Its responses may not cover every detail of a student's course material.
+- The five tests represent a limited sample and do not establish broad usability or educational effectiveness.
+
+The most valuable next step would be integrating a live AI model that can interpret different lecture notes and generate study materials based on the actual content provided.
+
+Before expanding the product, additional testing with college students would help determine whether the explanations are understandable, the practice questions are useful, and the tool genuinely improves the study process.
+
+## 9. Product Direction
+
+Study Simplified began as an exploration of how AI could make studying easier for college students.
+
+The submitted prototype demonstrates the basic workflow and provides evidence about the usefulness of a structured study-guide format. It also demonstrates the importance of communicating limitations rather than presenting unsupported responses as reliable information.
+
+The project remains an early prototype, with live AI integration and broader student testing as future priorities.
